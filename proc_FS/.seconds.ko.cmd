@@ -1,0 +1,1 @@
+savedcmd_seconds.ko := ld -r -m elf_x86_64 --compress-debug-sections=zlib -z noexecstack --no-warn-rwx-segments --build-id=sha1  -T /usr/src/kernels/6.18.7-200.fc43.x86_64/scripts/module.lds -o seconds.ko seconds.o seconds.mod.o .module-common.o
